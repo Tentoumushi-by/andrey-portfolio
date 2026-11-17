@@ -247,6 +247,27 @@
     .project-tile h3 { margin: 0; font-size: 17px; }
     .project-tile-link { color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
     .project-tile-link:hover { border-color: var(--red); transform: translateY(-2px); }
+    .portfolio-showcase { padding: 78px 0 84px; }
+    .portfolio-showcase .section-heading { margin-bottom: 24px; }
+    .portfolio-intro { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+    .portfolio-placeholder { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); max-width: 900px; min-height: 280px; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(135deg, rgba(255,41,56,.08), rgba(255,255,255,.02) 55%); }
+    .portfolio-placeholder + .portfolio-placeholder { margin-top: 18px; }
+    .portfolio-photo-slot { display: grid; min-height: 280px; padding: 14px; place-items: center; border-right: 1px solid var(--line); background: radial-gradient(70% 80% at 50% 50%, rgba(255,41,56,.12), transparent 80%); }
+    .portfolio-image-trigger { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+    .portfolio-image-trigger:focus-visible { outline: 2px solid var(--red-light); outline-offset: 4px; border-radius: 7px; }
+    .portfolio-image { display: block; width: 100%; max-height: 340px; height: auto; object-fit: contain; border-radius: 6px; }
+    .portfolio-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 28px; }
+    .portfolio-copy h3 { margin: 10px 0 9px; font: 600 24px/1.2 "Exo 2", "Manrope", sans-serif; letter-spacing: -.04em; }
+    .portfolio-copy p { margin: 0; color: #c3bdc0; font-size: 14px; line-height: 1.7; }
+    .portfolio-hint { margin-top: 18px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 560px) {
+      .portfolio-showcase { padding-block: 62px; }
+      .portfolio-placeholder { grid-template-columns: 1fr; }
+      .portfolio-photo-slot { min-height: 190px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .portfolio-photo-frame { min-height: 154px; }
+      .portfolio-copy { padding: 21px 18px; }
+      .portfolio-copy h3 { font-size: 21px; }
+    }
     @media (max-width: 850px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 560px) { .project-grid { grid-template-columns: 1fr; gap: 9px; } .project-tile { min-height: 80px; } }
       .contact-dialog { position: relative; width: min(480px, calc(100vw - 32px)); margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 14px; color: var(--text); background: #141215; box-shadow: 0 24px 90px rgba(0,0,0,.6); }
@@ -256,6 +277,11 @@
     .contact-dialog h2 { margin: 10px 44px 8px 0; font-size: 28px; }
     .contact-dialog-intro { margin: 0 0 20px; color: var(--muted); }
     .contact-dialog-links { display: grid; gap: 10px; }
+    .portfolio-lightbox { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 22px; overflow: auto; border: 0; color: var(--text); background: rgba(7,7,9,.97); }
+    .portfolio-lightbox::backdrop { background: rgba(0,0,0,.82); }
+    .portfolio-lightbox-stage { display: grid; min-height: 100%; place-items: center; }
+    .portfolio-lightbox-image { display: block; max-width: 100%; max-height: calc(100dvh - 44px); width: auto; height: auto; object-fit: contain; border-radius: 5px; }
+    .portfolio-lightbox-close { position: fixed; z-index: 1; top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; color: #fff; background: rgba(20,20,24,.86); font: 28px/1 sans-serif; cursor: pointer; }
     .contact-dialog-link { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 9px; color: var(--text); text-decoration: none; background: rgba(255,255,255,.025); }
     .contact-dialog-link span { color: var(--muted); font-size: 12px; }
     .contact-dialog-link strong { color: var(--red-light); font-size: 16px; }
@@ -323,6 +349,41 @@
         </div>
       </div>
     </section>
+    <section class="section portfolio-showcase" id="portfolio-showcase">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Портфолио</span>
+            <h2>Проекты в деталях</h2>
+            <p class="portfolio-intro">Фотографии и короткие описания выполненных работ.</p>
+          </div>
+        </div>
+        <article class="portfolio-placeholder">
+          <div class="portfolio-photo-slot">
+            <button class="portfolio-image-trigger" type="button" aria-label="Увеличить скриншот аналитического дашборда LMS">
+              <img class="portfolio-image" src="assets/lms-dashboard.jpg" alt="Дашборд мониторинга обучения сотрудников: показатели прохождения курсов и диаграммы по статусам и подразделениям">
+            </button>
+          </div>
+          <div class="portfolio-copy">
+            <span class="project-meta">Аналитика · LMS</span>
+            <h3>Аналитический дашборд LMS</h3>
+            <p>Дашборд помогает контролировать обучение сотрудников: отслеживать назначенные и пройденные курсы, процент прохождения и просрочки, а также анализировать показатели по подразделениям, курсам, статусам и выбранному периоду.</p>
+          </div>
+        </article>
+        <article class="portfolio-placeholder">
+          <div class="portfolio-photo-slot">
+            <button class="portfolio-image-trigger" type="button" aria-label="Увеличить скриншот сайта услуг Вика — мотодевушка">
+              <img class="portfolio-image" src="assets/mototours-site.jpg" alt="Главный экран сайта мотопрогулок, SUP-прогулок и фотосессий на мотоцикле в Геленджике">
+            </button>
+          </div>
+          <div class="portfolio-copy">
+            <span class="project-meta">Веб-разработка · сайт услуг</span>
+            <h3>Сайт услуг «Вика — мотодевушка»</h3>
+            <p>Сайт представляет услуги в Геленджике: мотопрогулки, SUP-прогулки и фотосессии на мотоцикле для девушек, помогая посетителям ознакомиться с предложениями и контактами.</p>
+          </div>
+        </article>
+      </div>
+    </section>
     <section class="section" id="projects">
       <div class="wrap">
         <div class="section-heading"><div><span class="section-label">Проекты</span><h2>Практика на реальной задаче</h2><p class="project-note">Все работы публикуются на Яндекс.Диске</p></div></div>
@@ -330,11 +391,18 @@
           <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/AyJRINYRuoSrZg" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по аналитике на Яндекс Диске"><h3>Аналитика</h3></a>
           <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/V3w4aZpXXIlC8A" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по веб-разработке на Яндекс Диске"><h3>Веб-разработка</h3></a>
           <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/Fk4eMGae9Abk_w" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по работе с документами на Яндекс Диске"><h3>Работа с документами</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/iRKjGFqX4lGMow" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект СММ на Яндекс Диске"><h3>СММ</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/iRKjGFqX4lGMow" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект SMM на Яндекс Диске"><h3>SMM</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/-Hejcx2L74U9NQ" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по дизайну на Яндекс Диске"><h3>Дизайн</h3></a>
           
         </div>
       </div>
     </section>
+<dialog class="portfolio-lightbox" id="portfolio-lightbox" aria-label="Увеличенный скриншот проекта">
+  <button class="portfolio-lightbox-close" type="button" aria-label="Закрыть увеличенное изображение">×</button>
+  <div class="portfolio-lightbox-stage">
+    <img class="portfolio-lightbox-image" alt="">
+  </div>
+</dialog>
 <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
   <div class="contact-dialog-inner">
     <button class="contact-dialog-close" type="button" aria-label="Закрыть окно контактов">×</button>
@@ -365,6 +433,33 @@
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
   dialog.addEventListener('close', () => trigger.focus());
+})();
+</script>
+<script>
+(() => {
+  const viewer = document.getElementById('portfolio-lightbox');
+  const viewerImage = viewer?.querySelector('.portfolio-lightbox-image');
+  const closeButton = viewer?.querySelector('.portfolio-lightbox-close');
+  if (!viewer || !viewerImage || typeof viewer.showModal !== 'function') return;
+
+  let activeTrigger = null;
+  document.querySelectorAll('.portfolio-image-trigger').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const image = trigger.querySelector('.portfolio-image');
+      if (!image) return;
+      activeTrigger = trigger;
+      viewerImage.src = image.currentSrc || image.src;
+      viewerImage.alt = image.alt;
+      viewer.showModal();
+      closeButton?.focus();
+    });
+  });
+
+  closeButton?.addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', (event) => {
+    if (event.target === viewer) viewer.close();
+  });
+  viewer.addEventListener('close', () => activeTrigger?.focus());
 })();
 </script>
 </body>
