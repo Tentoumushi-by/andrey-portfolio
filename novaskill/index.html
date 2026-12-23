@@ -178,6 +178,15 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 @media(max-width:1050px){.hero{grid-template-columns:1fr}}
 @media(max-width:600px){.hero,.section,.recommend{padding:12px}.hero h1{font-size:26px}.hero-stat{border:1px solid #3b3b3b;border-radius:5px;flex-direction:row;align-items:center;justify-content:flex-start;gap:9px;padding:10px}.hero-stat strong{font-size:24px}.hero-stat span{font-size:13px}.hero-metrics{gap:6px}.control-group{width:100%}.seg{width:100%;display:flex}.seg button{flex:1;min-height:41px;padding:7px 8px}.cta{width:100%;min-height:44px;justify-content:center}.sec-head{gap:9px}.sec-head h2{font-size:20px}.scenario-buttons button{min-height:48px}.metric small,.desc{font-size:13px}.overview-grid,.decision-grid{gap:9px}.hero-metrics{grid-template-columns:1fr}}
 
+
+/* Scenario result: each outcome has a clear and accessible highlight. */
+.status-chip.deficit{background:#d59a9d;border:1px solid #d59a9d;color:#261617}
+.status-chip.balance{background:#e8b99d;border:1px solid #e8b99d;color:#1a1412}
+.status-chip.reserve{background:#a9c2ad;border:1px solid #a9c2ad;color:#14251a}
+.status:has(.status-chip.deficit){border-color:#9c676b}
+.status:has(.status-chip.balance){border-color:#9f7864}
+.status:has(.status-chip.reserve){border-color:#779480}
+
 </style></head>
 <body><main class="shell">
 <header class="top"><div class="brand">NovaSkill</div></header>
