@@ -287,7 +287,8 @@
     .contact-dialog-link strong { color: var(--red-light); font-size: 16px; }
     .contact-dialog-link:hover { border-color: var(--red); }
     @media (max-width: 560px) { .contact-dialog-inner { padding: 24px 18px; } .contact-dialog h2 { font-size: 24px; } }
-  </style>
+  .knowledge-summary{padding:24px;min-height:280px}.knowledge-evidence{width:100%;text-align:left}.knowledge-evidence>strong{display:block;color:var(--text);font:600 clamp(22px,3vw,34px)/1.15 "Exo 2","Manrope",sans-serif;margin:12px 0 18px}.knowledge-evidence dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}.knowledge-evidence dl>div{border-top:1px solid var(--line);padding:11px 0 4px;min-width:0}.knowledge-evidence dt{font-size:clamp(18px,2.4vw,25px);font-weight:750;color:#fff;white-space:nowrap;letter-spacing:-.7px}.knowledge-evidence dd{margin:4px 0;font-size:12px;line-height:1.35;color:var(--muted)}.knowledge-caption{display:block;font-size:11px;color:var(--muted);margin-top:13px}.knowledge-link{color:var(--red-light);font-size:14px;font-weight:650;margin-top:18px;text-decoration:none}.knowledge-link:hover{text-decoration:underline}@media(max-width:850px){.knowledge-summary{min-height:0;padding:20px}}
+</style>
 </head>
 <body>
 <main id="top">
@@ -358,6 +359,23 @@
             <p class="portfolio-intro">Фотографии и короткие описания выполненных работ.</p>
           </div>
         </div>
+        <article class="portfolio-placeholder knowledge-card" id="ai-knowledge">
+          <div class="portfolio-photo-slot knowledge-summary">
+            <div class="knowledge-evidence" aria-label="Ключевые показатели проекта AI Knowledge">
+              <span class="project-meta">AI KNOWLEDGE</span>
+              <strong>Каждый ответ<br>имеет источник</strong>
+              <dl><div><dt>21</dt><dd>документ</dd></div><div><dt>5</dt><dd>ролей доступа</dd></div><div><dt>255/255</dt><dd>проверок пройдено</dd></div></dl>
+              <span class="knowledge-caption">Показатели итогового тестирования проекта</span>
+            </div>
+          </div>
+          <div class="portfolio-copy">
+            <span class="project-meta">Дипломный проект · AI и автоматизация</span>
+            <h3>AI Knowledge — корпоративная база знаний</h3>
+            <p>Локальное веб-приложение для работы с внутренними PDF и DOCX: поиск по регламентам, ответы со ссылками на источники, разграничение доступа по ролям и аналитика. Реализованы загрузка и управление документами, тестирование прав доступа и контроль точности ответов.</p>
+            <div class="project-tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>ACL</span><span>Тестирование</span></div>
+            <a class="knowledge-link" href="ai-knowledge/">Подробнее о проекте</a>
+          </div>
+        </article>
         <article class="portfolio-placeholder">
           <div class="portfolio-photo-slot">
             <button class="portfolio-image-trigger" type="button" aria-label="Увеличить изображение YAS Analytic">
