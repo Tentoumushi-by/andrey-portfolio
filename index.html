@@ -257,7 +257,9 @@
     .portfolio-placeholder + .portfolio-placeholder { margin-top: 18px; }
     .portfolio-photo-slot { display: grid; min-height: 280px; padding: 14px; place-items: center; border-right: 1px solid var(--line); background: radial-gradient(70% 80% at 50% 50%, rgba(255,41,56,.12), transparent 80%); }
     .portfolio-image-trigger { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
-    .portfolio-image-trigger:focus-visible { outline: 2px solid var(--red-light); outline-offset: 4px; border-radius: 7px; }
+    .portfolio-project-link { display:block; width:100%; cursor:pointer; }
+    .portfolio-project-link:hover { outline:1px solid var(--red); outline-offset:3px; border-radius:7px; }
+    .portfolio-project-link:focus-visible, .portfolio-image-trigger:focus-visible { outline: 2px solid var(--red-light); outline-offset: 4px; border-radius: 7px; }
     .portfolio-image { display: block; width: 100%; max-height: 340px; height: auto; object-fit: contain; border-radius: 6px; }
     .portfolio-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 28px; }
     .portfolio-copy h3 { margin: 10px 0 9px; font: 600 24px/1.2 "Exo 2", "Manrope", sans-serif; letter-spacing: -.04em; }
@@ -398,38 +400,41 @@
         </article>
         <article class="portfolio-placeholder">
           <div class="portfolio-photo-slot">
-            <button class="portfolio-image-trigger" type="button" aria-label="Увеличить изображение YAS Analytic">
+            <a class="portfolio-project-link" href="https://disk.yandex.ru/d/V5tchdCtEq7jsg" aria-label="Открыть материалы проекта: YAS Analytic — AI-бот аналитики">
               <img class="portfolio-image" src="assets/yas-analytic.png" alt="YAS Analytic — AI-агент для анализа Excel- и PDF-данных и отправки отчётов в Telegram">
-            </button>
+            </a>
           </div>
           <div class="portfolio-copy">
             <span class="project-meta">AI-агент · аналитика</span>
             <h3>YAS Analytic — AI-бот аналитики</h3>
             <p>Агент анализирует Excel- и PDF-данные, рассчитывает выручку, расходы, прибыль и рентабельность, проверяет полноту строк, выявляет ошибки и отправляет отчёты в Telegram. Также отслеживает рейтинги товаров и помесячную динамику показателей.</p>
+            <a class="knowledge-link" href="https://disk.yandex.ru/d/V5tchdCtEq7jsg">Открыть материалы проекта</a>
           </div>
         </article>
         <article class="portfolio-placeholder">
           <div class="portfolio-photo-slot">
-            <button class="portfolio-image-trigger" type="button" aria-label="Увеличить скриншот аналитического дашборда LMS">
+            <a class="portfolio-project-link" href="https://disk.yandex.ru/d/AyJRINYRuoSrZg/LMS-%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%B2%20Excel" aria-label="Открыть дашборд и файлы Excel: Аналитический дашборд LMS">
               <img class="portfolio-image" src="assets/lms-dashboard.jpg" alt="Дашборд мониторинга обучения сотрудников: показатели прохождения курсов и диаграммы по статусам и подразделениям">
-            </button>
+            </a>
           </div>
           <div class="portfolio-copy">
             <span class="project-meta">Аналитика · LMS</span>
             <h3>Аналитический дашборд LMS</h3>
             <p>Дашборд помогает контролировать обучение сотрудников: отслеживать назначенные и пройденные курсы, процент прохождения и просрочки, а также анализировать показатели по подразделениям, курсам, статусам и выбранному периоду.</p>
+            <a class="knowledge-link" href="https://disk.yandex.ru/d/AyJRINYRuoSrZg/LMS-%D0%B4%D0%B0%D1%88%D0%B1%D0%BE%D1%80%D0%B4%20%D0%B2%20Excel">Открыть дашборд и файлы Excel</a>
           </div>
         </article>
         <article class="portfolio-placeholder">
           <div class="portfolio-photo-slot">
-            <button class="portfolio-image-trigger" type="button" aria-label="Увеличить скриншот сайта услуг Вика — мотодевушка">
+            <a class="portfolio-project-link" href="https://tentoumushi-by.github.io/vika-gelendzhik/" aria-label="Открыть сайт: Сайт услуг «Вика — мотодевушка»">
               <img class="portfolio-image" src="assets/mototours-site.jpg" alt="Главный экран сайта мотопрогулок, SUP-прогулок и фотосессий на мотоцикле в Геленджике">
-            </button>
+            </a>
           </div>
           <div class="portfolio-copy">
             <span class="project-meta">Веб-разработка · сайт услуг</span>
             <h3>Сайт услуг «Вика — мотодевушка»</h3>
             <p>Сайт представляет услуги в Геленджике: мотопрогулки, SUP-прогулки и фотосессии на мотоцикле для девушек, помогая посетителям ознакомиться с предложениями и контактами.</p>
+            <a class="knowledge-link" href="https://tentoumushi-by.github.io/vika-gelendzhik/">Открыть сайт</a>
           </div>
         </article>
       </div>
