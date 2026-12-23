@@ -288,6 +288,7 @@
     .contact-dialog-link:hover { border-color: var(--red); }
     @media (max-width: 560px) { .contact-dialog-inner { padding: 24px 18px; } .contact-dialog h2 { font-size: 24px; } }
   .knowledge-summary{padding:24px;min-height:280px}.knowledge-evidence{width:100%;text-align:left}.knowledge-evidence>strong{display:block;color:var(--text);font:600 clamp(22px,3vw,34px)/1.15 "Exo 2","Manrope",sans-serif;margin:12px 0 18px}.knowledge-evidence dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}.knowledge-evidence dl>div{border-top:1px solid var(--line);padding:11px 0 4px;min-width:0}.knowledge-evidence dt{font-size:clamp(18px,2.4vw,25px);font-weight:750;color:#fff;white-space:nowrap;letter-spacing:-.7px}.knowledge-evidence dd{margin:4px 0;font-size:12px;line-height:1.35;color:var(--muted)}.knowledge-caption{display:block;font-size:11px;color:var(--muted);margin-top:13px}.knowledge-link{color:var(--red-light);font-size:14px;font-weight:650;margin-top:18px;text-decoration:none}.knowledge-link:hover{text-decoration:underline}@media(max-width:850px){.knowledge-summary{min-height:0;padding:20px}}
+.knowledge-card .knowledge-summary{padding:14px;min-height:0;position:relative;background:#0d0d0f}.knowledge-visual{margin:0;width:100%;position:relative;border-radius:6px;overflow:hidden}.knowledge-visual .portfolio-image{height:auto;max-height:none;object-fit:cover;aspect-ratio:3/2}.knowledge-visual figcaption{position:absolute;inset:0 auto auto 0;padding:16px 18px;font:650 clamp(20px,2.4vw,30px)/1.15 "Exo 2","Manrope",sans-serif;color:#fff;text-shadow:0 2px 6px #000;background:linear-gradient(115deg,rgba(0,0,0,.68),transparent);pointer-events:none;letter-spacing:-.03em}.knowledge-card .portfolio-copy p{line-height:1.55}
 </style>
 </head>
 <body>
@@ -361,12 +362,12 @@
         </div>
         <article class="portfolio-placeholder knowledge-card" id="ai-knowledge">
           <div class="portfolio-photo-slot knowledge-summary">
-            <div class="knowledge-evidence" aria-label="Ключевые показатели проекта AI Knowledge">
-              <span class="project-meta">AI KNOWLEDGE</span>
-              <strong>Каждый ответ<br>имеет источник</strong>
-              <dl><div><dt>21</dt><dd>документ</dd></div><div><dt>5</dt><dd>ролей доступа</dd></div><div><dt>255/255</dt><dd>проверок пройдено</dd></div></dl>
-              <span class="knowledge-caption">Показатели итогового тестирования проекта</span>
-            </div>
+            <figure class="knowledge-visual">
+              <button class="portfolio-image-trigger" type="button" aria-label="Увеличить тематическую обложку AI Knowledge">
+                <img class="portfolio-image" src="assets/ai-knowledge-cover.png" alt="Тематическая обложка AI Knowledge: документы, папки и ноутбук на рабочем столе" loading="lazy">
+              </button>
+              <figcaption>AI Knowledge</figcaption>
+            </figure>
           </div>
           <div class="portfolio-copy">
             <span class="project-meta">Дипломный проект · AI и автоматизация</span>
