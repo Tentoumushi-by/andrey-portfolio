@@ -187,6 +187,16 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 .status:has(.status-chip.balance){border-color:#9f7864}
 .status:has(.status-chip.reserve){border-color:#779480}
 
+
+/* The recommendation destination remains visibly marked after the CTA activates. */
+.recommend.jump{border-color:#e8b99d;background:#211b19;box-shadow:0 0 0 2px #e8b99d70,0 0 24px #e8b99d20;animation:recommend-pulse 1.15s ease-out}
+.recommend.jump .sec-head{border-color:#947967}
+.recommend.jump .step{border-color:#685147;background:#29211e}
+.recommend.jump .num{border-color:#e8b99d;color:#e8b99d}
+.recommend.jump h2{color:#f3cdb5}
+@keyframes recommend-pulse{0%{box-shadow:0 0 0 5px #e8b99d,0 0 36px #e8b99d65}100%{box-shadow:0 0 0 2px #e8b99d70,0 0 24px #e8b99d20}}
+@media(prefers-reduced-motion:reduce){.recommend.jump{animation:none!important}}
+
 </style></head>
 <body><main class="shell">
 <header class="top"><div class="brand">NovaSkill</div></header>
