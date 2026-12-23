@@ -94,6 +94,17 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 @keyframes mark{30%{box-shadow:0 0 0 3px #aaa}}
 @media(max-width:600px){.hero,.section,.recommend{padding:12px}.hero-stat{border-left:0;border-top:1px solid #393939;align-items:center}.hero h1{font-size:25px}.hero-metrics{gap:0}.sec-head{padding-bottom:7px}}
 
+
+/* Legible analytical labels, including on narrow displays. */
+.eyebrow,.tag{font-size:12px;line-height:1.4;color:#c7c7c7;letter-spacing:.5px}
+.hero-stat span,.hero p,.sec-head p,.metric small,.desc,.formula,.legend,.chart-value,.signal small,.team-line span,.funnel-label,.pair-label,.evening span,.scale,.status p,.step p,.recommend .sec-head p,.note,.note.warn,.recommend .note{font-size:14px;line-height:1.4;color:#d0d0d0}
+.metric small,.signal small,.funnel-label{font-weight:600}
+.seg button,.scenario-buttons button,.status-chip,.cta{font-size:13px;line-height:1.35}
+.chart-row strong{font-size:14px;color:#e6e6e6}
+.foot{font-size:13px;line-height:1.45;color:#c2c2c2}
+.chart-row{grid-template-columns:58px minmax(0,1fr) 76px}
+@media(max-width:600px){.hero-stat span,.hero p,.sec-head p,.metric small,.desc,.formula,.legend,.chart-value,.signal small,.team-line span,.funnel-label,.pair-label,.evening span,.scale,.status p,.step p,.recommend .sec-head p,.note,.note.warn,.recommend .note{font-size:13px;line-height:1.45}.chart-row{grid-template-columns:54px minmax(0,1fr) 64px}.foot{font-size:12px}}
+
 </style></head>
 <body><main class="shell">
 <header class="top"><div class="brand">NovaSkill</div></header>
