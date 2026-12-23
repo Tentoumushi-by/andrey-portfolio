@@ -157,7 +157,7 @@
     .education-list { display: grid; gap: 12px; }
     .edu { display: flex; gap: 15px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 8px; background: rgba(17,17,20,.7); }
     .edu strong { display: block; font-size: 14px; font-weight: 620; }
-    .edu span { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+    .edu div > span { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
     .contacts { padding: 88px 0 84px; display: grid; grid-template-columns: 1fr 1fr; gap: 62px; align-items: center; }
     .contacts h2 { max-width: 450px; }
     .contacts p { color: var(--muted); margin: 17px 0 0; font-size: 15px; }
@@ -246,6 +246,9 @@
     .project-tile { min-height: 106px; display: grid; place-items: center; padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(135deg, rgba(255,41,56,.09), rgba(255,255,255,.02) 55%); text-align: center; }
     .project-tile h3 { margin: 0; font-size: 17px; }
     .project-tile-link { color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
+    .edu-link { cursor: pointer; transition: border-color .2s; }
+    .edu-link:hover { border-color: var(--red); }
+    .edu-link:focus-visible, .project-tile-link:focus-visible { outline: 2px solid var(--red-light); outline-offset: 3px; }
     .project-tile-link:hover { border-color: var(--red); transform: translateY(-2px); }
     .portfolio-showcase { padding: 78px 0 84px; }
     .portfolio-showcase .section-heading { margin-bottom: 24px; }
@@ -336,7 +339,7 @@
       <div class="wrap education-row education">
         <div><span class="section-label">Образование</span><h2>Профильное обучение</h2></div>
         <div class="education-list">
-          <div class="edu"><a class="edu-brand" href="https://komexspo.ru/" target="_blank" rel="noopener noreferrer" aria-label="Официальный сайт КОМЭКСПО"><img class="edu-logo" src="https://lh3.googleusercontent.com/d/1Hy_IqxhVeg38os-c_Wa-Tli-ZNuAx9wf=s200" alt="Логотип группы компаний КОМЭКСПО"></a><div><strong>КОМЭКСПО · AI-оператор</strong><span>Профильное обучение завершено · получен диплом государственного образца</span></div></div>
+          <a class="edu edu-link" href="https://komexspo.ru/" aria-label="Официальный сайт КОМЭКСПО"><span class="edu-brand"><img class="edu-logo" src="https://lh3.googleusercontent.com/d/1Hy_IqxhVeg38os-c_Wa-Tli-ZNuAx9wf=s200" alt="Логотип группы компаний КОМЭКСПО"></span><div><strong>КОМЭКСПО · AI-оператор</strong><span>Профильное обучение завершено · получен диплом государственного образца</span></div></a>
         </div>
       </div>
     </section>
@@ -435,12 +438,12 @@
       <div class="wrap">
         <div class="section-heading"><div><span class="section-label">Проекты</span><h2>Практика на реальной задаче</h2><p class="project-note">Все работы публикуются на Яндекс.Диске</p></div></div>
         <div class="project-grid">
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/AyJRINYRuoSrZg" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по аналитике на Яндекс Диске"><h3>Аналитика</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/V3w4aZpXXIlC8A" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по веб-разработке на Яндекс Диске"><h3>Веб-разработка</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/Fk4eMGae9Abk_w" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по работе с документами на Яндекс Диске"><h3>Работа с документами</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/iRKjGFqX4lGMow" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект SMM на Яндекс Диске"><h3>SMM</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/-Hejcx2L74U9NQ" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект по дизайну на Яндекс Диске"><h3>Дизайн</h3></a>
-          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/V5tchdCtEq7jsg" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект AI-агентов на Яндекс Диске"><h3>AI-агенты</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/AyJRINYRuoSrZg" aria-label="Открыть проект по аналитике на Яндекс Диске"><h3>Аналитика</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/V3w4aZpXXIlC8A" aria-label="Открыть проект по веб-разработке на Яндекс Диске"><h3>Веб-разработка</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/Fk4eMGae9Abk_w" aria-label="Открыть проект по работе с документами на Яндекс Диске"><h3>Работа с документами</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/iRKjGFqX4lGMow" aria-label="Открыть проект SMM на Яндекс Диске"><h3>SMM</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/-Hejcx2L74U9NQ" aria-label="Открыть проект по дизайну на Яндекс Диске"><h3>Дизайн</h3></a>
+          <a class="project-tile project-tile-link" href="https://disk.yandex.ru/d/V5tchdCtEq7jsg" aria-label="Открыть проект AI-агентов на Яндекс Диске"><h3>AI-агенты</h3></a>
           
         </div>
       </div>
